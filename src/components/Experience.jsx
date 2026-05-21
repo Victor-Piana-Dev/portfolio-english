@@ -9,7 +9,7 @@ export default function Experience() {
     {
       role: "Front-end Developer",
       company: "Tech Agency / House of Hagens", // Substitua pelo nome real da empresa se desejar
-      period: "3 Years of Experience", // Ajuste o período conforme seu histórico real
+      period: "4 Years of Experience", // Ajuste o período conforme seu histórico real
       description: "Responsible for developing, maintaining, and evolving web interfaces focused on high-fidelity visuals, responsiveness, and performance.",
       keyClients: ["3M", "FINI", "HM Engenharia"],
       achievements: [
